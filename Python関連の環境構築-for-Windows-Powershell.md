@@ -93,7 +93,9 @@ Poetry version 1.1.13
 >参考資料：[Windows10環境でmakeコマンドを使用する方法【ハマリ回避】 - Qiita](https://qiita.com/BARANCE_TW/items/c7ffdb311df84d47bddd#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E5%85%88%E3%82%92c%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E7%9B%B4%E4%B8%8B%E3%81%AB%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B)
 
 #### 2.2 パスの設定
-本ページの方法に従って、Cドライブ直下にMake for Windowsをインストールした場合、`C:\GnuWin32\bin`をパスに追加してください。
+本ページの方法に従って、Cドライブ直下にMake for Windowsをインストールした場合、`C:\GnuWin32\bin`をパスに追加してください。  
+別の場所にインストールした場合は、適宜読み替えてください。
+![sys-env-path](https://user-images.githubusercontent.com/31930148/177766709-240a4f7d-2bfd-40f2-9cef-5760fcca74d0.PNG)
 
 参考資料：[【Windows 11対応】Path環境変数を設定／編集して、独自のコマンドを実行可能にする：Tech TIPS - ＠IT](https://atmarkit.itmedia.co.jp/ait/articles/1805/11/news035.html)
 
