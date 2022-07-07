@@ -65,7 +65,7 @@ Poetry version 1.1.13
 
 参考資料：[Introduction | Documentation | Poetry - Python dependency management and packaging made easy](https://python-poetry.org/docs/)
 
-## [WIP]Make for Windowsのインストール
+## Make for Windowsのインストール
 >**Note**  
 >この章は、
 >[Windows10環境でmakeコマンドを使用する方法【ハマリ回避】 - Qiita](https://qiita.com/BARANCE_TW/items/c7ffdb311df84d47bddd)
@@ -114,7 +114,7 @@ py -3.8 -m venv .venv
 プロジェクトルートに`.venv`というフォルダが新たに作成されたら、成功です。
 >**Note**  
 >Windowsのエクスプローラから`.venv`というフォルダが見えない場合は、隠しファイルを非表示にする設定になっている可能性があります。  
->隠しファイルを表示する設定に変更することを推奨します。  
+>その場合は、隠しファイルを表示する設定に変更することを推奨します。  
 >参考資料: [隠しファイルを表示する Microsoftサポート](https://support.microsoft.com/ja-jp/windows/%E9%9A%A0%E3%81%97%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B-0320fe58-0117-fd59-6851-9b7f9840fdb2)
 
 ### 2. Pythonパッケージのインストール
