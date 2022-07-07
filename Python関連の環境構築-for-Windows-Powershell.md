@@ -22,7 +22,7 @@ Python 3.8.10
 > py -3.8 --version
 Python 3.8 not found!
 Installed Pythons found by C:\WINDOWS\py.exe Launcher for Windows
--3.8-64 *
+-3.6-64 *
 
 Requested Python version (3.8) not installed, use -0 for available pythons
 ```
