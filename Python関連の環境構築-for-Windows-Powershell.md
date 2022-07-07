@@ -29,7 +29,7 @@ Requested Python version (3.8) not installed, use -0 for available pythons
 
 ### Python3.8のインストール
 [Python3.8の配布ページ](https://www.python.org/downloads/release/python-384/)
-から、Windows向けインストーラをダウンロードしてください。
+から、Windows向けインストーラ(`Windows x86-64 executable installer`)をダウンロードしてください。
 
 ダウンロード後、インストーラを実行しPython3.8をインストールしてください。
 
