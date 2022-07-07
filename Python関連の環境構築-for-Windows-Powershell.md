@@ -4,6 +4,30 @@
 - [このリポジトリ](https://github.com/KatLab-MiyazakiUniv/etrobocon2022-camera-system)をCloneしている
 
 ## Python3.8のインストール
+
+### Python3.8の存在確認
+以下のコマンドを実行し、正常にバージョンが表示された場合は、この章は読み飛ばしてください。
+```
+py -3.8 --version
+```
+
+以下、正常にバージョンが表示される場合の例。
+```
+> py -3.8 --version
+Python 3.8.10
+```
+
+以下、正常にバージョンが表示されない場合の例。
+```
+> py -3.8 --version
+Python 3.8 not found!
+Installed Pythons found by C:\WINDOWS\py.exe Launcher for Windows
+-3.8-64 *
+
+Requested Python version (3.8) not installed, use -0 for available pythons
+```
+
+### Python3.8のインストール
 [Python3.8の配布ページ](https://www.python.org/downloads/release/python-384/)
 から、Windows向けインストーラをダウンロードしてください。
 
@@ -64,12 +88,14 @@ Poetry version 1.1.13
 
 その後の画面は、デフォルトの設定のままインストールを進めて問題ありません。
 
->**Note**
+>**Note**  
 >インストール先をCドライブ直下にしなかった場合(`Program Files`フォルダ等を想定)、`make`コマンドのパスにスペースが入ってうまく動かないそうです。  
 >参考資料：[Windows10環境でmakeコマンドを使用する方法【ハマリ回避】 - Qiita](https://qiita.com/BARANCE_TW/items/c7ffdb311df84d47bddd#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E5%85%88%E3%82%92c%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E7%9B%B4%E4%B8%8B%E3%81%AB%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B)
 
 #### 2.2 パスの設定
-Coming soon...
+本ページの方法に従って、Cドライブ直下にMake for Windowsをインストールした場合、`C:\GnuWin32\bin`をパスに追加してください。
+
+参考資料：[【Windows 11対応】Path環境変数を設定／編集して、独自のコマンドを実行可能にする：Tech TIPS - ＠IT](https://atmarkit.itmedia.co.jp/ait/articles/1805/11/news035.html)
 
 ## Pythonの仮想環境のセットアップ
 PowerShellでプロジェクトルート(`etrobocon2022-camera-system`)を開き、次の手順に従ってカメラシステム専用のPython環境を作成します。
