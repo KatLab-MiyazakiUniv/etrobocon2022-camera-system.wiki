@@ -1,0 +1,87 @@
+## 前提条件
+- OSがWindowso10又は、Windows11である
+- PowerShellを利用できる
+- gitを利用できる(WSLから利用するgitでも可)
+- [このリポジトリ](https://github.com/KatLab-MiyazakiUniv/etrobocon2022-camera-system)をCloneしている
+
+## Python3.8のインストール
+[Python3.8の配布ページ](https://www.python.org/downloads/release/python-384/)
+から、Windows向けインストーラをダウンロードしてください。
+
+ダウンロード後、インストーラを実行しPython3.8をインストールしてください。
+
+インストールが完了した後、以下のコマンドを実行し`Python 3.8.??`のように、バージョンが表示されればインストールは成功です。
+
+```
+py -3.8 --version
+```
+
+>**Note**  
+>`py`(もしくは`py.exe`)コマンドは、Windows向けの公式Pythonランチャーです。
+>このPythonランチャーのおかげで、PCに複数のバージョンのPythonがインストールされている場合でも、実行時にバージョンを指定することができます。  
+>参考資料：[Pythonの実行方法: Python環境構築ガイド - python.jp](https://www.python.jp/install/windows/py_launcher.html#mzDjw)
+
+## Poetryのインストール
+Coming soon...
+
+## Make for Windowsのインストール
+>**Note**  
+>この章は、
+>[Windows10環境でmakeコマンドを使用する方法【ハマリ回避】 - Qiita](https://qiita.com/BARANCE_TW/items/c7ffdb311df84d47bddd)
+>を参考にしています。
+
+### 1. Make for Windowsののダウンロード
+[Make for Windowsの配布ページ](http://gnuwin32.sourceforge.net/packages/make.htm)
+からセットアップ用プログラムをダウンロードしてください(`Complete package, except sources`を選択)。
+
+![make-for-windows](https://user-images.githubusercontent.com/31930148/177750522-f78b22c6-307a-4b35-9fb3-6247627c34d0.PNG)
+
+### 2. セットアップ用プログラムの実行
+>**Warning**  
+>適当に`Next`を押さず、以下の説明の通りにインストールを行ってください。
+
+Coming soon...
+
+### 3. Pythonの仮想環境のセットアップ
+PowerShellでプロジェクトルート(`etrobocon2022-camera-system`)を開き、次の手順に従ってカメラシステム専用のPython環境を作成します。
+
+>**Note**  
+>WSLでプロジェクトルートを開いている場合は、`powershell.exe`コマンドを実行することでプロジェクトルートをPowershellで開くことができます。
+
+#### 3.1 Virtualenvのセットアップ
+カメラシステム専用のPython環境をVirutualenvを用いて作成します。
+以下のコマンドをプロジェクトルートで実行すると、仮想環境を作成することができます。
+```
+py -3.8 -m venv .venv
+```
+プロジェクトルートに`.venv`というフォルダが新たに作成されたら、成功です。
+>**Note**  
+>Windowsのエクスプローラから`.venv`というフォルダが見えない場合は、隠しファイルを非表示にする設定になっている可能性があります。
+>[参考資料](https://support.microsoft.com/ja-jp/windows/%E9%9A%A0%E3%81%97%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B-0320fe58-0117-fd59-6851-9b7f9840fdb2#:~:text=%5B%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%5D%20%E3%83%9C%E3%82%BF%E3%83%B3%E3%82%92%E9%81%B8%E6%8A%9E%E3%81%97,%E3%81%AE%E9%A0%86%E3%81%AB%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%BE%E3%81%99%E3%80%82)をもとに、隠しファイルを表示する設定に変更することを推奨します。
+
+#### 3.2 Pythonパッケージのインストール
+Poetryを用いてカメラシステムに必要なパッケージをインストールします。
+以下のコマンドを実行することで、インストールを行うことができます。
+
+```
+poetry install
+```
+
+#### 3.3 実行（動作確認）
+以下のコマンドを実行し、正常にテストを実行できたら環境構築は成功です。
+
+```
+make test
+```
+
+以下、出力例
+
+```
+> make test
+poetry run python -m unittest
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+```
