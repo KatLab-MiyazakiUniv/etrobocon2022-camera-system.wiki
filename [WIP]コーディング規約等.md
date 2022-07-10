@@ -21,7 +21,11 @@ Coming soon...?
 
 ## おまけ
 ### 基本的なコーディング規約
+>**ToDo**  
+>コーディングの際に必要となる最低限の規約をここに書く。
 Coming soon...
 
 ### Type Hintsの例
+>**ToDo**  
+>コーディングの際に良く記述するであろうType Hintsの例をここに書く。
 Coming soon...
