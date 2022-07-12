@@ -33,9 +33,9 @@ Requested Python version (3.8) not installed, use -0 for available pythons
 
 ダウンロード後、インストーラを実行しPython3.8をインストールしてください。
 
-P.S.  
-[Microsoft Store](https://www.microsoft.com/store/productId/9MSSZTT1N39L)
-からもダウンロードできるようです。
+>**Update 2022-07-12**  
+>[Microsoft Store](https://www.microsoft.com/store/productId/9MSSZTT1N39L)
+>からもダウンロードできるようです。
 
 インストールが完了した後、PowerShellから以下のコマンドを実行し`Python 3.8.??`のように、バージョンが表示されればインストールは成功です。
 
