@@ -42,5 +42,5 @@ make: *** [style] エラー 1
 ```
 
 ```python
-import cv2  # nopep8: E261
+import cv2  # nopep8: E402
 ```
