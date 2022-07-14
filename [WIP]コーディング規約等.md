@@ -29,3 +29,18 @@ Coming soon...
 >**ToDo**  
 >コーディングの際に良く記述するであろうType Hintsの例をここに書く。
 Coming soon...
+
+### PEP8のエラーを無視したい場合
+無視したい行に、`  # nopep8: [エラー番号]`を追記する。
+
+
+
+以下、エラーメッセージとそれを無視するための設定例。
+```text
+camera_system\camera_interface.py:18:1: E402 module level import not at top of file
+make: *** [style] エラー 1
+```
+
+```python
+import cv2  # nopep8: E261
+```
