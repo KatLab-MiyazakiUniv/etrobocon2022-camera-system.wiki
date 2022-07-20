@@ -44,4 +44,7 @@ make: *** [style] エラー 1
 import cv2  # noqa
 ```
 
+>**Note**  
+>無視できないエラーもあります
+
 参考: [Introduction — pycodestyle 2.8.0 documentation](https://pycodestyle.pycqa.org/en/latest/intro.html?highlight=noqa#error-codes:~:text=(%5E)%20These%20checks,for%20special%20cases.)
