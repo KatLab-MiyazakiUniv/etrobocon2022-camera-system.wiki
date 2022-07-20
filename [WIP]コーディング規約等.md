@@ -31,8 +31,7 @@ Coming soon...
 Coming soon...
 
 ### PEP8のエラーを無視したい場合
-無視したい行に、`  # nopep8: [エラー番号]`を追記する。
-
+無視したい行に、`  # noqa`を追記する。
 
 
 以下、エラーメッセージとそれを無視するための設定例。
@@ -42,5 +41,33 @@ make: *** [style] エラー 1
 ```
 
 ```python
-import cv2  # nopep8: E402
+import cv2  # noqa
 ```
+
+#### 行毎に無視することが可能なエラーのリスト
+
+code | sample message
+-- | --
+E1 | Indentation
+E121 (*^) | continuation line under-indented for hanging indent
+E122 (^) | continuation line missing indentation or outdented
+E124 (^) | closing bracket does not match visual indentation
+E125 (^) | continuation line with same indent as next logical line
+E126 (*^) | continuation line over-indented for hanging indent
+E127 (^) | continuation line over-indented for visual indent
+E128 (^) | continuation line under-indented for visual indent
+E129 (^) | visually indented line with same indent as next logical line
+E131 (^) | continuation line unaligned for hanging indent
+  |  
+E5 | Line length
+E501 (^) | line too long (82 > 79 characters)
+  |  
+E7 | Statement
+E711 (^) | comparison to None should be ‘if cond is None:’
+E712 (^) | comparison to True should be ‘if cond is True:’ or ‘if cond:’
+E721 (^) | do not compare types, use ‘isinstance()’
+  |  
+W5 | Line break warning
+W505 (*^) | doc line too long (82 > 79 characters)
+
+参考及び引用元: [Introduction — pycodestyle 2.8.0 documentation](https://pycodestyle.pycqa.org/en/latest/intro.html?highlight=noqa#error-codes:~:text=(%5E)%20These%20checks,for%20special%20cases.)
