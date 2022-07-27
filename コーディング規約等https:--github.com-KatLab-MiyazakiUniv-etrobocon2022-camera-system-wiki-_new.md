@@ -19,7 +19,7 @@ age = 10
 body_weight_kg = 65.4
 print("名前: %s, 年齢: %d, 体重: %f" % (name, age, body_weight_kg))
 ```
-- [参考資料: 組み込み型 — Python 3.8.10 ドキュメント](https://docs.python.org/ja/3.8/library/stdtypes.html#old-string-formatting)
+参考: [組み込み型 — Python 3.8.10 ドキュメント](https://docs.python.org/ja/3.8/library/stdtypes.html#old-string-formatting)
 
 >**Note**  
 >`%`演算子の採用理由は、プログラミング演習等で頻繁に利用するC言語の変数展開と書式が似ており、混乱が少ないと考えたためである。
@@ -40,6 +40,6 @@ import cv2  # noqa
 ```
 
 >**Note**  
->無視できないエラーもあります
+>無視できないエラーもある。
 
 参考: [Introduction — pycodestyle 2.8.0 documentation](https://pycodestyle.pycqa.org/en/latest/intro.html?highlight=noqa#error-codes:~:text=(%5E)%20These%20checks,for%20special%20cases.)
