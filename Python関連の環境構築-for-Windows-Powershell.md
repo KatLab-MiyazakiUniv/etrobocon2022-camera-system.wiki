@@ -52,7 +52,7 @@ py -3.8 --version
 PowerShellを開き、以下のコマンドを実行してください。
 
 ```
-(Invoke-WebRequest -Uri https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py -UseBasicParsing).Content | python -
+(Invoke-WebRequest -Uri https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py -UseBasicParsing).Content | py -3.8 -
 ```
 
 インストール完了後、一旦PowerShellを閉じてください。  
