@@ -15,6 +15,7 @@
 ### モバイルホットスポットの設定
 #### 1. モバイルホットスポットの設定画面を開く
 タスクバーに表示されているネットワークアイコンをクリックし、以下の画像を参考にモバイルホットスポットの設定画面を開く。
+
 ![tempsnip](https://user-images.githubusercontent.com/31930148/192467250-6467f7d6-4716-435c-94cf-a99dbad1b885.png)
 
 >**Note**  
@@ -25,6 +26,7 @@
 
 #### 3. ネットワーク名(SSID)とパスワードを設定し保存する
 Slackの`etrobocon2022-資料`チャンネルを参考に設定し保存する。
+
 ![image](https://user-images.githubusercontent.com/31930148/192469509-07d677d8-df6f-4727-ab2e-8ad32cc54171.png)
 
 #### 4. モバイルホットスポットを有効化した後、走行体を起動する
@@ -34,6 +36,7 @@ Slackの`etrobocon2022-資料`チャンネルを参考に設定し保存する�
 #### 5. 走行体のIPアドレスを確認する
 走行体がモバイルホットスポットに接続している場合、モバイルホットスポットの設定画面にホスト名やIPアドレスが表示される。
 このIPアドレスを用いることで、走行体へのSSH接続やコマンドファイルの転送等を行うことができる。
+
 ![tempsnip](https://user-images.githubusercontent.com/31930148/192482197-f1a66f2b-db57-435c-8896-b92a40cacfe5.png)
 
 >**Warning**  
@@ -66,10 +69,12 @@ Slackの`etrobocon2022-資料`チャンネルを参考に設定し保存する�
 #### 2.4GHz/5GHz切替スイッチ
 本体側面にスライド式の周波数切替スイッチがある。
 なお、使用する周波数に応じてSSIDが異なる。
+
 ![image](https://user-images.githubusercontent.com/31930148/192960378-24f5bcc7-db6a-439d-bff9-65e96b1e066b.png)
 
 #### 接続情報
 本体裏面に接続情報が記載されている。
+
 ![image](https://user-images.githubusercontent.com/31930148/192960537-5e88dbcf-b9d2-4497-a8ba-c6d20a47d512.png)
 
 ### セットアップ方法
