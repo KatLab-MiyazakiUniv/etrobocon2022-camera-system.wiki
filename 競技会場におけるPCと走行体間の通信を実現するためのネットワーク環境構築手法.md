@@ -62,12 +62,10 @@ Slackの`etrobocon2022-資料`チャンネルを参考に設定し保存する�
 #### 2.4GHz/5GHz切替スイッチ
 本体側面にスライド式の周波数切替スイッチがある。
 なお、使用する周波数に応じてSSIDが異なる。
-
 ![image](https://user-images.githubusercontent.com/31930148/192960378-24f5bcc7-db6a-439d-bff9-65e96b1e066b.png)
 
 #### 接続情報
 本体裏面に接続情報が記載されている。
-
 ![image](https://user-images.githubusercontent.com/31930148/192960537-5e88dbcf-b9d2-4497-a8ba-c6d20a47d512.png)
 
 ### セットアップ方法
